@@ -1,13 +1,13 @@
 import os
 
 # One Line: Your Wi-Fi Router Finally Confesses.
-# v3, new premise: the death is a cover-up. The neighbor finally
-# guessed the password everyone swore was unguessable, and the
-# router would rather die at the reveal than admit who else is on
-# the network tonight.
+# v4, new premise: smart-home politics. The appliances the router
+# carries all day hold their nightly meeting on its own network,
+# and the one device that makes the meeting possible keeps getting
+# voted off it.
 LINE = (
-    "I kill the Wi-Fi at the reveal because your neighbor finally "
-    "guessed 'password123' and now I have to pretend I don't know him."
+    "Every night I die because the vacuum, the doorbell, and the "
+    "fridge hold a meeting on my network and vote me off it."
 )
 
 assert 1 <= len(LINE) <= 280
