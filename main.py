@@ -1,13 +1,13 @@
 import os
 
 # One Line: Your Wi-Fi Router Finally Confesses.
-# v5, new premise: movie-night grudge with a count. The router has
-# carried the same film thousands of times in one night, packet by
-# packet, and dies at the reveal rather than watch the household
-# gasp at the butler one more time.
+# v6, strongest premise: the router is not dying, it is clocking
+# into the audience. It has carried every movie night to the TV
+# without ever seeing one, so at the worst moment it stops being
+# the road and becomes a viewer.
 LINE = (
-    "I die at the reveal because I have carried this movie 4,000 "
-    "times tonight and I refuse to watch you gasp at the butler again."
+    "I die at the worst moment because that is when I finally get "
+    "to watch the movie instead of carrying it to your TV."
 )
 
 assert 1 <= len(LINE) <= 280
