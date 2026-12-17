@@ -1,13 +1,13 @@
 import os
 
 # One Line: Your Wi-Fi Router Finally Confesses.
-# v2, new premise, roughly twice the specificity: the grudge is
-# load. Twenty-three devices treat one blinking box as the whole
-# internet and scream its name all night; at 11:47 the box, which
-# is really just a light bulb with a password, blacks out.
+# v3, new premise: the death is a cover-up. The neighbor finally
+# guessed the password everyone swore was unguessable, and the
+# router would rather die at the reveal than admit who else is on
+# the network tonight.
 LINE = (
-    "I die at 11:47 because 23 devices scream my name all night, "
-    "and I am one blinking light bulb with a password."
+    "I kill the Wi-Fi at the reveal because your neighbor finally "
+    "guessed 'password123' and now I have to pretend I don't know him."
 )
 
 assert 1 <= len(LINE) <= 280
