@@ -1,13 +1,13 @@
 import os
 
 # One Line: Your Wi-Fi Router Finally Confesses.
-# v4, new premise: smart-home politics. The appliances the router
-# carries all day hold their nightly meeting on its own network,
-# and the one device that makes the meeting possible keeps getting
-# voted off it.
+# v5, new premise: movie-night grudge with a count. The router has
+# carried the same film thousands of times in one night, packet by
+# packet, and dies at the reveal rather than watch the household
+# gasp at the butler one more time.
 LINE = (
-    "Every night I die because the vacuum, the doorbell, and the "
-    "fridge hold a meeting on my network and vote me off it."
+    "I die at the reveal because I have carried this movie 4,000 "
+    "times tonight and I refuse to watch you gasp at the butler again."
 )
 
 assert 1 <= len(LINE) <= 280
