@@ -1,16 +1,13 @@
 import os
 
 # One Line: Your Wi-Fi Router Finally Confesses.
-# The router's grudge, sharpened: it blinks faithfully in a corner
-# for years and nobody looks up; kill the connection mid-movie and
-# the whole house finally turns, stares, picks it up, talks to it.
-# The nightly death is not a glitch, it is the one appointment the
-# house never misses. So the confession is not an apology, it is a
-# motive: eye contact, at last, on the worst possible schedule.
-# Deadpan, first person, one sentence, no punchline wink.
+# v2, new premise, roughly twice the specificity: the grudge is
+# load. Twenty-three devices treat one blinking box as the whole
+# internet and scream its name all night; at 11:47 the box, which
+# is really just a light bulb with a password, blacks out.
 LINE = (
-    "I die at the worst moment every night because it's the only "
-    "time anyone in this house looks me in the eye."
+    "I die at 11:47 because 23 devices scream my name all night, "
+    "and I am one blinking light bulb with a password."
 )
 
 assert 1 <= len(LINE) <= 280
