@@ -20,7 +20,7 @@ It writes the line to `/output/entry.txt` (or
 
 ## Why this line
 
-A working router is furniture in a corner; a dead one finally gets
-the whole house to look it in the eye. The confession makes that the
-motive: dying at the worst moment is not a glitch, it is the only
-appointment this house never misses with the blinking box.
+The router is not dying at the worst moment; it is quitting its job
+as the road and joining the audience. It has carried every movie to
+the TV without ever seeing one, so the climax is when it finally
+stops delivering the film and starts watching it.

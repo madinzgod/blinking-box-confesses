@@ -1,10 +1,10 @@
 import os
 
 # One Line: Your Wi-Fi Router Finally Confesses.
-# v6, strongest premise: the router is not dying, it is clocking
-# into the audience. It has carried every movie night to the TV
-# without ever seeing one, so at the worst moment it stops being
-# the road and becomes a viewer.
+# v6 premise: the router is not failing at the worst moment, it is
+# resigning from being the road and clocking into the audience. It
+# has carried every movie to the TV without ever seeing one, so the
+# climax is exactly when it stops delivering and starts watching.
 LINE = (
     "I die at the worst moment because that is when I finally get "
     "to watch the movie instead of carrying it to your TV."
@@ -12,6 +12,7 @@ LINE = (
 
 assert 1 <= len(LINE) <= 280
 assert "\n" not in LINE
+assert LINE.endswith(".")
 
 
 def main():
